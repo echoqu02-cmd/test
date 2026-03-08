@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-[#FDFCF8] text-[#2C2621]">
+
+    <nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-serif font-bold tracking-tighter">COFFEE.LAB</div>
+        <ul class="hidden md:flex space-x-12 text-sm uppercase tracking-widest font-medium">
+            <li class="hover:text-amber-700 cursor-pointer transition">Origin</li>
+            <li class="hover:text-amber-700 cursor-pointer transition">Roastery</li>
+            <li class="hover:text-amber-700 cursor-pointer transition">Shop</li>
+        </ul>
+        <button class="border border-[#2C2621] px-6 py-2 text-sm hover:bg-[#2C2621] hover:text-white transition-all">CART (0)</button>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8 py-12 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-6 z-10">
+            <span class="text-amber-700 font-semibold tracking-[0.2em] text-xs uppercase mb-4 block">Est. 2024 / Limited Batch</span>
+            <h1 class="text-7xl lg:text-9xl font-serif leading-none mb-8">
+                Pure <br>
+                <span class="italic font-normal text-amber-800/80">Essence.</span>
+            </h1>
+            <p class="max-w-md text-lg text-gray-600 mb-10 leading-relaxed">
+                不只是咖啡，而是一场关于味觉的精密实验。从埃塞俄比亚高地到你的杯中，我们只保留最纯粹的灵魂。
+            </p>
+            <div class="flex items-center space-x-6">
+                <a href="#" class="bg-[#2C2621] text-white px-10 py-4 rounded-full font-medium hover:scale-105 transition-transform shadow-xl">立即探索</a>
+                <a href="#" class="flex items-center group font-semibold text-sm tracking-widest uppercase">
+                    WATCH STORY 
+                    <span class="ml-2 group-hover:translate-x-2 transition-transform">→</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-6 relative">
+            <div class="absolute -top-10 -right-10 w-40 h-40 border border-amber-200 rounded-full opacity-50"></div>
+            
+            <div class="relative overflow-hidden group shadow-2xl rounded-sm">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1000" 
+                     alt="Coffee beans" 
+                     class="w-full h-[600px] object-cover grayscale-[20%] group-hover:scale-110 transition-transform duration-700">
+                
+                <div class="absolute bottom-8 -left-8 bg-white/80 backdrop-blur-md p-6 max-w-[200px] shadow-lg hidden md:block">
+                    <p class="text-xs uppercase tracking-tighter text-gray-400 mb-2">Current Bean</p>
+                    <p class="font-serif italic text-lg">Sidamo G1</p>
+                    <div class="mt-4 h-[1px] bg-amber-700 w-12"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="bg-[#2C2621] text-[#FDFCF8] py-4 overflow-hidden whitespace-nowrap">
+        <div class="animate-marquee inline-block">
+            <span class="mx-10 text-sm tracking-[0.3em] uppercase italic">Freshly Roasted</span>
+            <span class="mx-10 text-sm tracking-[0.3em] uppercase italic">Ethically Sourced</span>
+            <span class="mx-10 text-sm tracking-[0.3em] uppercase italic">Artisan Craft</span>
+            <span class="mx-10 text-sm tracking-[0.3em] uppercase italic">World Class Quality</span>
+        </div>
+    </div>
+
+</body>
+</html>
